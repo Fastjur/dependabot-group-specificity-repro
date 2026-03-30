@@ -1,0 +1,10 @@
+{
+  "name": "dependabot-group-specificity-repro",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@apollo/client": "^4.0.0",
+    "@aws-sdk/client-dynamodb": "^3.1000.0"
+  }
+}
+

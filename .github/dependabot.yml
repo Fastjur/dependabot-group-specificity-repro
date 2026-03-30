@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      # Pattern-based group defined FIRST - should win per docs
+      aws:
+        patterns:
+          - "@aws-sdk/*"
+
+      # Catch-all defined LAST - should only get leftovers per docs
+      minor-and-patch-updates:
+        dependency-type: "production"
+        update-types: ["minor", "patch"]
+
